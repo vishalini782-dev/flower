@@ -1,0 +1,268 @@
+/* Mobile View */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .home-text h1 {
+        font-size: 30px;
+    }
+
+    .home-text p {
+        font-size: 16px;
+    }
+
+    .home-image img {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    .cards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+    }
+}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Verdana;
+}
+
+body{
+background:#fff5f8;
+}
+
+/* Navbar */
+nav{
+height:80px;
+background:linear-gradient(45deg,#ff1493,#ff69b4);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 40px;
+box-shadow:0 5px 15px gray;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+font-weight:bold;
+-webkit-text-stroke:0.5px black;
+transition:0.4s;
+}
+
+.menu a:hover{
+color:yellow;
+transform:scale(1.1);
+}
+
+.logo-box{
+display:flex;
+align-items:center;
+color:white;
+}
+
+.logo{
+width:60px;
+height:60px;
+border-radius:50%;
+border:3px solid white;
+margin-right:10px;
+}
+
+/* Home */
+.home{
+display:flex;
+justify-content:space-around;
+align-items:center;
+padding:80px;
+}
+
+.text{
+width:45%;
+animation:slide 2s;
+}
+
+.text h1,.page h1{
+font-size:45px;
+background:linear-gradient(red,purple);
+-webkit-background-clip:text;
+color:transparent;
+-webkit-text-stroke:1px black;
+}
+
+.text p,.page p{
+font-size:22px;
+margin-top:20px;
+color:#444;
+animation:fade 2s;
+}
+
+button{
+margin-top:25px;
+padding:12px 30px;
+border:none;
+border-radius:30px;
+background:linear-gradient(pink,deeppink);
+color:white;
+font-size:18px;
+box-shadow:0 5px 15px gray;
+cursor:pointer;
+}
+
+.image img{
+width:350px;
+border-radius:30px;
+box-shadow:0 10px 25px black;
+animation:float 3s infinite;
+}
+/*About*/
+.about{
+display:flex;
+justify-content:space-around;
+align-items:center;
+padding:80px;
+}
+.text{
+width:45%;
+animation:slide 2s;
+}
+
+.text h1,.page h1{
+font-size:45px;
+background:linear-gradient(red,purple);
+-webkit-background-clip:text;
+color:transparent;
+-webkit-text-stroke:1px black;
+}
+
+.text p,.page p{
+font-size:22px;
+margin-top:20px;
+color:#444;
+animation:fade 2s;
+}
+
+
+.image img{
+width:350px;
+border-radius:30px;
+box-shadow:0 10px 25px black;
+animation:float 3s infinite;
+}
+
+/* Cards */
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+width:230px;
+background:white;
+padding:15px;
+border-radius:20px;
+box-shadow:0 8px 20px gray;
+transition:0.5s;
+animation:fade 1s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+}
+
+.card img{
+width:100%;
+height:180px;
+border-radius:15px;
+}
+
+.card h3{
+margin:10px;
+color:#d6006d;
+}
+
+.card p{
+font-size:20px;
+font-weight:bold;
+}
+
+/* Pages */
+.page{
+text-align:center;
+padding:60px;
+}
+
+/* Footer */
+footer{
+background:#ff1493;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:50px;
+}
+
+/* Animation */
+@keyframes slide{
+from{
+transform:translateX(-100px);
+opacity:0;
+}
+to{
+transform:translateX(0);
+opacity:1;
+}
+}
+
+@keyframes fade{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@keyframes float{
+50%{
+transform:translateY(-15px);
+}
+}
